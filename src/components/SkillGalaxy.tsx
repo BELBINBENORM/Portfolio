@@ -26,87 +26,87 @@ interface CategoryTheme {
 
 const CATEGORY_THEMES: Record<string, CategoryTheme> = {
   'generative ai & llms': {
-    primary: '#38bdf8',
-    secondary: '#0284c7',
-    glow: 'rgba(56, 189, 248, 0.45)',
-    hubBgDark: '#082f49',
-    hubBgLight: '#e0f2fe',
-    tagDark: '#bae6fd',
-    tagLight: '#0369a1',
+    primary: '#6366F1',
+    secondary: '#4F46E5',
+    glow: 'rgba(99, 102, 241, 0.45)',
+    hubBgDark: '#101225',
+    hubBgLight: '#e0e7ff',
+    tagDark: '#D6D6FF',
+    tagLight: '#3730a3',
   },
   'machine learning': {
-    primary: '#c084fc',
-    secondary: '#9333ea',
-    glow: 'rgba(192, 132, 252, 0.45)',
-    hubBgDark: '#3b0764',
-    hubBgLight: '#f3e8ff',
-    tagDark: '#e9d5ff',
-    tagLight: '#7e22ce',
+    primary: '#8D8FF8',
+    secondary: '#6366F1',
+    glow: 'rgba(141, 143, 248, 0.45)',
+    hubBgDark: '#101225',
+    hubBgLight: '#e0e7ff',
+    tagDark: '#D6D6FF',
+    tagLight: '#3730a3',
   },
   'data engineering & automation': {
-    primary: '#60a5fa',
-    secondary: '#2563eb',
-    glow: 'rgba(96, 165, 250, 0.45)',
-    hubBgDark: '#172554',
-    hubBgLight: '#dbeafe',
-    tagDark: '#bfdbfe',
-    tagLight: '#1d4ed8',
+    primary: '#A5B4FC',
+    secondary: '#818CF8',
+    glow: 'rgba(165, 180, 252, 0.45)',
+    hubBgDark: '#101225',
+    hubBgLight: '#e0e7ff',
+    tagDark: '#D6D6FF',
+    tagLight: '#3730a3',
   },
   'databases & vector search': {
-    primary: '#34d399',
-    secondary: '#059669',
-    glow: 'rgba(52, 211, 153, 0.45)',
-    hubBgDark: '#022c22',
-    hubBgLight: '#d1fae5',
-    tagDark: '#a7f3d0',
-    tagLight: '#047857',
+    primary: '#818CF8',
+    secondary: '#4F46E5',
+    glow: 'rgba(129, 140, 248, 0.45)',
+    hubBgDark: '#101225',
+    hubBgLight: '#e0e7ff',
+    tagDark: '#D6D6FF',
+    tagLight: '#3730a3',
   },
   'data analysis & visualization': {
-    primary: '#fbbf24',
-    secondary: '#d97706',
-    glow: 'rgba(251, 191, 36, 0.45)',
-    hubBgDark: '#451a03',
-    hubBgLight: '#fef3c7',
-    tagDark: '#fde68a',
-    tagLight: '#b45309',
+    primary: '#C4B5FD',
+    secondary: '#8B5CF6',
+    glow: 'rgba(196, 181, 253, 0.45)',
+    hubBgDark: '#101225',
+    hubBgLight: '#ede9fe',
+    tagDark: '#D6D6FF',
+    tagLight: '#5b21b6',
   },
   'devops & deployment': {
-    primary: '#818cf8',
-    secondary: '#4f46e5',
-    glow: 'rgba(129, 140, 248, 0.45)',
-    hubBgDark: '#1e1b4b',
+    primary: '#6366F1',
+    secondary: '#4338CA',
+    glow: 'rgba(99, 102, 241, 0.45)',
+    hubBgDark: '#101225',
     hubBgLight: '#e0e7ff',
-    tagDark: '#c7d2fe',
-    tagLight: '#4338ca',
+    tagDark: '#D6D6FF',
+    tagLight: '#3730a3',
   },
   'backend & apis': {
-    primary: '#2dd4bf',
-    secondary: '#0d9488',
-    glow: 'rgba(45, 212, 191, 0.45)',
-    hubBgDark: '#042f2e',
-    hubBgLight: '#ccfbf1',
-    tagDark: '#99f6e4',
-    tagLight: '#0f766e',
+    primary: '#8D8FF8',
+    secondary: '#4F46E5',
+    glow: 'rgba(141, 143, 248, 0.45)',
+    hubBgDark: '#101225',
+    hubBgLight: '#e0e7ff',
+    tagDark: '#D6D6FF',
+    tagLight: '#3730a3',
   },
   'languages': {
-    primary: '#f43f5e',
-    secondary: '#e11d48',
-    glow: 'rgba(244, 63, 94, 0.45)',
-    hubBgDark: '#4c0519',
-    hubBgLight: '#ffe4e6',
-    tagDark: '#fecdd3',
-    tagLight: '#be123c',
+    primary: '#D6D6FF',
+    secondary: '#8D8FF8',
+    glow: 'rgba(214, 214, 255, 0.45)',
+    hubBgDark: '#101225',
+    hubBgLight: '#f5f5ff',
+    tagDark: '#F5F5FF',
+    tagLight: '#3730a3',
   },
 };
 
 const DEFAULT_THEME: CategoryTheme = {
-  primary: '#5ad7ff',
-  secondary: '#0284c7',
-  glow: 'rgba(90, 215, 255, 0.4)',
-  hubBgDark: '#0b192c',
-  hubBgLight: '#e0f2fe',
-  tagDark: '#bae6fd',
-  tagLight: '#0369a1',
+  primary: '#6366F1',
+  secondary: '#4F46E5',
+  glow: 'rgba(99, 102, 241, 0.4)',
+  hubBgDark: '#101225',
+  hubBgLight: '#e0e7ff',
+  tagDark: '#D6D6FF',
+  tagLight: '#3730a3',
 };
 
 function getCatTheme(name: string): CategoryTheme {
@@ -661,9 +661,9 @@ export const SkillGalaxy: React.FC<SkillGalaxyProps> = ({
         bgGrad.addColorStop(0.5, '#f1f5f9');
         bgGrad.addColorStop(1, '#e2e8f0');
       } else {
-        bgGrad.addColorStop(0, '#0a1428');
-        bgGrad.addColorStop(0.5, '#060c1a');
-        bgGrad.addColorStop(1, '#03060f');
+        bgGrad.addColorStop(0, '#080A1C');
+        bgGrad.addColorStop(0.5, '#040515');
+        bgGrad.addColorStop(1, '#040515');
       }
       ctx.fillStyle = bgGrad;
       ctx.fillRect(0, 0, width, height);
@@ -674,8 +674,8 @@ export const SkillGalaxy: React.FC<SkillGalaxyProps> = ({
           width * 0.45, height * 0.45, 0,
           width * 0.45, height * 0.45, width * 0.48
         );
-        nebulaGrad.addColorStop(0, 'rgba(56, 189, 248, 0.06)');
-        nebulaGrad.addColorStop(0.5, 'rgba(192, 132, 252, 0.03)');
+        nebulaGrad.addColorStop(0, 'rgba(99, 102, 241, 0.08)');
+        nebulaGrad.addColorStop(0.5, 'rgba(141, 143, 248, 0.04)');
         nebulaGrad.addColorStop(1, 'rgba(0, 0, 0, 0)');
         ctx.fillStyle = nebulaGrad;
         ctx.fillRect(0, 0, width, height);
@@ -710,7 +710,7 @@ export const SkillGalaxy: React.FC<SkillGalaxyProps> = ({
           0,
           Math.PI * 2
         );
-        ctx.strokeStyle = isLight ? 'rgba(148, 163, 184, 0.35)' : 'rgba(135, 162, 255, 0.14)';
+        ctx.strokeStyle = isLight ? 'rgba(148, 163, 184, 0.35)' : 'rgba(73, 76, 160, 0.25)';
         ctx.setLineDash([4, 6]);
         ctx.stroke();
         ctx.setLineDash([]);
@@ -731,7 +731,7 @@ export const SkillGalaxy: React.FC<SkillGalaxyProps> = ({
         ctx.lineTo(sys.x, sys.y);
         ctx.strokeStyle = isCurrentCategory
           ? (isLight ? 'rgba(2, 132, 199, 0.35)' : sys.theme.glow)
-          : (isLight ? 'rgba(203, 213, 225, 0.4)' : 'rgba(135, 162, 255, 0.07)');
+          : (isLight ? 'rgba(203, 213, 225, 0.4)' : 'rgba(41, 45, 73, 0.4)');
         ctx.lineWidth = isCurrentCategory ? 1.4 : 1;
         ctx.stroke();
 
@@ -750,8 +750,8 @@ export const SkillGalaxy: React.FC<SkillGalaxyProps> = ({
             Math.PI * 2
           );
           ctx.strokeStyle = isCurrentCategory
-            ? (isLight ? 'rgba(2, 132, 199, 0.28)' : 'rgba(90, 215, 255, 0.24)')
-            : (isLight ? 'rgba(203, 213, 225, 0.25)' : 'rgba(135, 162, 255, 0.08)');
+            ? (isLight ? 'rgba(2, 132, 199, 0.28)' : 'rgba(141, 143, 248, 0.32)')
+            : (isLight ? 'rgba(203, 213, 225, 0.25)' : 'rgba(41, 45, 73, 0.3)');
           ctx.lineWidth = 1;
           ctx.setLineDash([3, 5]);
           ctx.stroke();
@@ -774,8 +774,8 @@ export const SkillGalaxy: React.FC<SkillGalaxyProps> = ({
 
       // Glowing aura
       const coreGlow = ctx.createRadialGradient(0, 0, 10, 0, 0, coreR * 2);
-      coreGlow.addColorStop(0, isLight ? 'rgba(2, 132, 199, 0.3)' : 'rgba(56, 189, 248, 0.4)');
-      coreGlow.addColorStop(0.6, isLight ? 'rgba(2, 132, 199, 0.1)' : 'rgba(56, 189, 248, 0.1)');
+      coreGlow.addColorStop(0, isLight ? 'rgba(79, 70, 229, 0.3)' : 'rgba(99, 102, 241, 0.4)');
+      coreGlow.addColorStop(0.6, isLight ? 'rgba(79, 70, 229, 0.1)' : 'rgba(99, 102, 241, 0.1)');
       coreGlow.addColorStop(1, 'rgba(0, 0, 0, 0)');
       ctx.fillStyle = coreGlow;
       ctx.beginPath();
@@ -785,27 +785,27 @@ export const SkillGalaxy: React.FC<SkillGalaxyProps> = ({
       // Outer ring
       ctx.beginPath();
       ctx.arc(0, 0, coreR + 5, 0, Math.PI * 2);
-      ctx.strokeStyle = isLight ? 'rgba(2, 132, 199, 0.55)' : 'rgba(56, 189, 248, 0.75)';
+      ctx.strokeStyle = isLight ? 'rgba(79, 70, 229, 0.55)' : 'rgba(141, 143, 248, 0.75)';
       ctx.lineWidth = 1.8;
       ctx.stroke();
 
       // Core disc
       ctx.beginPath();
       ctx.arc(0, 0, coreR, 0, Math.PI * 2);
-      ctx.fillStyle = isLight ? '#ffffff' : '#08172c';
+      ctx.fillStyle = isLight ? '#ffffff' : '#101225';
       ctx.fill();
-      ctx.strokeStyle = isLight ? '#0284c7' : '#38bdf8';
+      ctx.strokeStyle = isLight ? '#4f46e5' : '#6366F1';
       ctx.lineWidth = 2.2;
       ctx.stroke();
 
       // Central Hub Label: "CORE SKILL"
-      ctx.fillStyle = isLight ? '#0f172a' : '#ffffff';
+      ctx.fillStyle = isLight ? '#0f172a' : '#F5F5FF';
       ctx.font = 'bold 11px "Space Grotesk", sans-serif';
       ctx.textAlign = 'center';
       ctx.textBaseline = 'middle';
       ctx.fillText('CORE SKILL', 0, -4);
 
-      ctx.fillStyle = isLight ? '#0284c7' : '#38bdf8';
+      ctx.fillStyle = isLight ? '#4f46e5' : '#8D8FF8';
       ctx.font = '7.5px "Space Grotesk", sans-serif';
       ctx.fillText('CAPABILITIES', 0, 7);
       ctx.restore();
@@ -876,15 +876,15 @@ export const SkillGalaxy: React.FC<SkillGalaxyProps> = ({
           ? sys.y - hubR - 22
           : sys.y + hubR + 8;
 
-        ctx.fillStyle = isLight ? 'rgba(255, 255, 255, 0.96)' : 'rgba(8, 14, 28, 0.94)';
+        ctx.fillStyle = isLight ? 'rgba(255, 255, 255, 0.96)' : 'rgba(16, 18, 37, 0.94)';
         ctx.beginPath();
         ctx.roundRect(sys.x - labelWidth / 2, pillY - (inCategoryFocus ? 8 : 6), labelWidth, inCategoryFocus ? 16 : 12, inCategoryFocus ? 8 : 6);
         ctx.fill();
-        ctx.strokeStyle = isCurrentCategory ? sys.theme.primary : (isLight ? '#cbd5e1' : 'rgba(135, 162, 255, 0.2)');
+        ctx.strokeStyle = isCurrentCategory ? sys.theme.primary : (isLight ? '#cbd5e1' : 'rgba(73, 76, 160, 0.3)');
         ctx.lineWidth = inCategoryFocus ? 1.4 : 1;
         ctx.stroke();
 
-        ctx.fillStyle = isLight ? '#0f172a' : (isCurrentCategory ? '#ffffff' : '#cbd5e1');
+        ctx.fillStyle = isLight ? '#0f172a' : (isCurrentCategory ? '#F5F5FF' : '#B6B9D2');
         ctx.fillText(hubLabel, sys.x, pillY);
 
         // --- Individual Skills orbiting this Hub ---
@@ -909,7 +909,7 @@ export const SkillGalaxy: React.FC<SkillGalaxyProps> = ({
           // Node body circle
           ctx.beginPath();
           ctx.arc(skill.x, skill.y, nodeR, 0, Math.PI * 2);
-          ctx.fillStyle = isLight ? '#ffffff' : '#0b162c';
+          ctx.fillStyle = isLight ? '#ffffff' : '#171A30';
           ctx.fill();
           ctx.lineWidth = 1.2;
           ctx.strokeStyle = sys.theme.primary;
@@ -976,15 +976,15 @@ export const SkillGalaxy: React.FC<SkillGalaxyProps> = ({
               Math.min(visibleWorldBottom - pillH / 2 - 5, labelY)
             );
 
-            ctx.fillStyle = isLight ? 'rgba(255, 255, 255, 0.94)' : 'rgba(8, 14, 28, 0.92)';
+            ctx.fillStyle = isLight ? 'rgba(255, 255, 255, 0.94)' : 'rgba(16, 18, 37, 0.94)';
             ctx.lineWidth = 0.8;
-            ctx.strokeStyle = isLight ? '#cbd5e1' : 'rgba(135, 162, 255, 0.22)';
+            ctx.strokeStyle = isLight ? '#cbd5e1' : 'rgba(73, 76, 160, 0.35)';
             ctx.beginPath();
             ctx.roundRect(pillOffsetX - pillW / 2, pillOffsetY - pillH / 2, pillW, pillH, 5);
             ctx.fill();
             ctx.stroke();
 
-            ctx.fillStyle = isLight ? '#0f172a' : '#e2e8f0';
+            ctx.fillStyle = isLight ? '#0f172a' : '#F5F5FF';
             ctx.textAlign = 'center';
             ctx.textBaseline = 'middle';
             lines.forEach((line, lineIndex) => {
@@ -1029,7 +1029,7 @@ export const SkillGalaxy: React.FC<SkillGalaxyProps> = ({
         // Node body disc
         ctx.beginPath();
         ctx.arc(skill.x, skill.y, nodeR, 0, Math.PI * 2);
-        ctx.fillStyle = isLight ? '#ffffff' : sys.theme.hubBgDark;
+        ctx.fillStyle = isLight ? '#ffffff' : '#202440';
         ctx.fill();
         ctx.lineWidth = 2.4;
         ctx.strokeStyle = sys.theme.primary;
@@ -1091,7 +1091,7 @@ export const SkillGalaxy: React.FC<SkillGalaxyProps> = ({
             Math.min(visibleWorldBottom - pillH / 2 - 5, labelY)
           );
 
-          ctx.fillStyle = isLight ? '#0284c7' : '#082f49';
+          ctx.fillStyle = isLight ? '#4f46e5' : '#101225';
           ctx.beginPath();
           ctx.roundRect(pillOffsetX - pillW / 2, pillOffsetY - pillH / 2, pillW, pillH, 5);
           ctx.fill();
@@ -1100,7 +1100,7 @@ export const SkillGalaxy: React.FC<SkillGalaxyProps> = ({
           ctx.strokeStyle = sys.theme.primary;
           ctx.stroke();
 
-          ctx.fillStyle = '#ffffff';
+          ctx.fillStyle = '#F5F5FF';
           ctx.textAlign = 'center';
           ctx.textBaseline = 'middle';
           lines.forEach((line, lineIndex) => {

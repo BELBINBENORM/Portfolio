@@ -142,7 +142,7 @@ export const getNodeTypeConfig = (type?: string) => {
     return {
       typeKey: 'input',
       badge: 'INPUT / CLIENT',
-      color: '#5ad7ff',
+      color: '#8D8FF8',
       glowClass: 'node-theme-input',
       Icon: Terminal,
     };
@@ -151,7 +151,7 @@ export const getNodeTypeConfig = (type?: string) => {
     return {
       typeKey: 'ai',
       badge: 'AI / AGENT / MODEL',
-      color: '#b594ff',
+      color: '#6366F1',
       glowClass: 'node-theme-ai',
       Icon: BrainCircuit,
     };
@@ -160,7 +160,7 @@ export const getNodeTypeConfig = (type?: string) => {
     return {
       typeKey: 'database',
       badge: 'DATABASE / STORAGE',
-      color: '#a3e635',
+      color: '#A5B4FC',
       glowClass: 'node-theme-database',
       Icon: Database,
     };
@@ -169,7 +169,7 @@ export const getNodeTypeConfig = (type?: string) => {
     return {
       typeKey: 'pipeline',
       badge: 'PIPELINE / INGESTION',
-      color: '#efd18d',
+      color: '#818CF8',
       glowClass: 'node-theme-pipeline',
       Icon: Workflow,
     };
@@ -178,7 +178,7 @@ export const getNodeTypeConfig = (type?: string) => {
     return {
       typeKey: 'output',
       badge: 'OUTPUT / RESULT',
-      color: '#ff7b92',
+      color: '#D6D6FF',
       glowClass: 'node-theme-output',
       Icon: Zap,
     };
@@ -186,7 +186,7 @@ export const getNodeTypeConfig = (type?: string) => {
   return {
     typeKey: 'service',
     badge: 'SERVICE / API / MCP',
-    color: '#5d7cff',
+    color: '#6366F1',
     glowClass: 'node-theme-service',
     Icon: Server,
   };
@@ -473,7 +473,7 @@ export function ArchitectureFlow({
                 orient="auto"
                 markerUnits="strokeWidth"
               >
-                <path d="M0,1 L6,4 L0,7 L2,4 Z" fill="rgba(135, 162, 255, 0.75)" />
+                <path d="M0,1 L6,4 L0,7 L2,4 Z" fill="rgba(141, 143, 248, 0.75)" />
               </marker>
 
               <marker
@@ -485,7 +485,7 @@ export function ArchitectureFlow({
                 orient="auto"
                 markerUnits="strokeWidth"
               >
-                <path d="M0,1 L7,4.5 L0,8 L2.5,4.5 Z" fill="#5ad7ff" />
+                <path d="M0,1 L7,4.5 L0,8 L2.5,4.5 Z" fill="#6366F1" />
               </marker>
             </defs>
 

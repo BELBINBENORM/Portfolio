@@ -94,8 +94,8 @@ function HeroNeuralCanvas({ theme = 'dark' }: { theme?: 'dark' | 'light' }) {
     }[] = [];
 
     const colors = isLight
-      ? ['#0284c7', '#6366f1', '#2563eb', '#d97706', '#059669']
-      : ['#38bdf8', '#818cf8', '#60a5fa', '#f59e0b', '#34d399'];
+      ? ['#4f46e5', '#6366f1', '#4338ca', '#818cf8', '#6366f1']
+      : ['#6366F1', '#8D8FF8', '#D6D6FF', '#494CA0', '#A5B4FC'];
 
     for (let i = 0; i < numNodes; i++) {
       nodes.push({
@@ -140,7 +140,7 @@ function HeroNeuralCanvas({ theme = 'dark' }: { theme?: 'dark' | 'light' }) {
             ctx.lineTo(nodes[j].x, nodes[j].y);
             ctx.strokeStyle = isLight
               ? `rgba(79, 70, 229, ${opacity * 1.3})`
-              : `rgba(135, 162, 255, ${opacity})`;
+              : `rgba(141, 143, 248, ${opacity * 0.85})`;
             ctx.lineWidth = 0.8;
             ctx.stroke();
           }
@@ -168,8 +168,8 @@ function HeroNeuralCanvas({ theme = 'dark' }: { theme?: 'dark' | 'light' }) {
           ctx.moveTo(node.x, node.y);
           ctx.lineTo(mouse.x, mouse.y);
           ctx.strokeStyle = isLight
-            ? `rgba(2, 132, 199, ${mAlpha * 1.4})`
-            : `rgba(90, 215, 255, ${mAlpha})`;
+            ? `rgba(79, 70, 229, ${mAlpha * 1.4})`
+            : `rgba(99, 102, 241, ${mAlpha})`;
           ctx.lineWidth = 1;
           ctx.stroke();
         }
@@ -1697,6 +1697,7 @@ function App() {
                   </div>
                 </div>
 
+
                 {/* Constellation Interactive Node Map */}
                 <div className="constellation-wrap">
                   <div
@@ -1705,18 +1706,23 @@ function App() {
                     aria-label="Project constellation interactive map"
                   >
                       {filteredProjects.slice(0, 48).map((entry, index) => {
+                        const catKey = (entry.category || '').trim();
                         const colorClass =
-                          entry.category === 'AI AGENTS & LLM APPS' || entry.project_type === 'END-TO-END AI SYSTEM'
-                            ? 'system'
-                            : entry.url_type === 'git' || entry.url_type === 'github'
-                            ? 'github'
-                            : entry.category === 'PUBLISHED DATASETS'
-                            ? 'dataset'
-                            : String(entry.url || entry.kaggle_url || '').includes('/models/')
-                            ? 'model'
-                            : entry.category === 'COURSEWORK & FOUNDATIONS'
-                            ? 'academic'
-                            : 'notebook';
+                          catKey === 'AI AGENTS & LLM APPS' || entry.project_type === 'END-TO-END AI SYSTEM'
+                            ? 'cat-ai-agents'
+                            : catKey === 'ML ENGINEERING TOOLS'
+                            ? 'cat-ml-tools'
+                            : catKey === 'APPLIED ML & COMPETITIONS'
+                            ? 'cat-applied-ml'
+                            : catKey === 'DATA ENGINEERING & PIPELINES'
+                            ? 'cat-data-pipelines'
+                            : catKey === 'DATA ANALYSIS & INSIGHTS'
+                            ? 'cat-data-analysis'
+                            : catKey === 'PUBLISHED DATASETS'
+                            ? 'cat-published-datasets'
+                            : catKey === 'COURSEWORK & FOUNDATIONS'
+                            ? 'cat-coursework'
+                            : 'cat-ai-agents';
 
                         const {
                           x,
@@ -1778,7 +1784,7 @@ function App() {
                               }
                             >
                               <strong>{entry.title}</strong>
-                              <small>{entry.project_type || entry.category}</small>
+                              <small className={`point-category-tag ${colorClass}`}>{entry.project_type || entry.category}</small>
                             </span>
                           </button>
                         );
@@ -1824,7 +1830,7 @@ function App() {
                       { step: 'EVALUATION & CI', desc: 'Execute automated test suites, OOF validation & groundedness checks' },
                       { step: 'PRODUCTION SYSTEM', desc: 'Containerize via Docker and deploy robust, reproducible services' },
                     ]).map((item, index) => (
-                      <div key={`${item.step}-${index}`} className="thinking-step thinking-marquee-step">
+                      <div key={`${item.step}-${index}`} className={`thinking-step thinking-marquee-step step-color-${(index % 6) + 1}`}>
                         <div className="step-index">0{(index % 6) + 1}</div>
                         <div className="step-label">{item.step}</div>
                         <p className="step-subdesc">{item.desc}</p>
